@@ -990,6 +990,12 @@
     "model": "https://OC135.github.io/test6/SH60J30.glb"
 },
 {
+    "name":"SH-60K JMSDF",
+     "rotation":[0,0,0],
+    "position":[0,0,0],
+    "model": "https://OC135.github.io/test6/sh60k1.glb"
+},
+{
     "name":"MH-60M US.Army",
      "rotation":[0,0,0],
     "position":[0,0,0],
