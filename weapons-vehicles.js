@@ -1191,7 +1191,7 @@
     "name":"KC-46 F-35A",
      "rotation":[0,0,0],
     "position":[0,0,0],
-    "model": "https://OC135.github.io/test6/kc46f35a1.glb"
+    "model": "https://OC135.github.io/test8/kc46f35a2.glb"
 },
 {
     "name":"KC-135R F-35A",
@@ -1209,7 +1209,7 @@
     "name":"KC-46 F-22A",
      "rotation":[0,0,0],
     "position":[0,0,0],
-    "model": "https://OC135.github.io/test6/kc46f22a1.glb"
+    "model": "https://OC135.github.io/test8/kc46f22a2.glb"
 },
 {
     "name":"KC-135R F-22A",
@@ -1227,7 +1227,7 @@
     "name":"KC-46 F-15E",
      "rotation":[0,0,0],
     "position":[0,0,0],
-    "model": "https://OC135.github.io/test6/kc46f15e1.glb"
+    "model": "https://OC135.github.io/test8/kc46f15e2.glb"
 },
 {
     "name":"KC-135R F-15E",
@@ -1281,7 +1281,7 @@
     "name":"KC-46 E-4B",
      "rotation":[0,0,0],
     "position":[0,0,0],
-    "model": "https://OC135.github.io/test6/kc46e41.glb"
+    "model": "https://OC135.github.io/test8/kc46e42.glb"
 },
 {
     "name":"kaape",
@@ -2013,7 +2013,7 @@
     "name":"KC-46 B-2A",
      "rotation":[0,0,0],
     "position":[0,0,0],
-    "model": "https://OC135.github.io/test6/kc46b2a1.glb"
+    "model": "https://OC135.github.io/test8/kc46b2a2.glb"
 },
 {
     "name":"KC-46 F/A-18F #1",
